@@ -4,7 +4,7 @@
 + `com.wireless4024.mc.bukcore.api`
   - `CommandBase : CommandExecutor, TabCompleter`
     > an interface extending `CommandExecutor` and `TabCompleter`
-  - `KotlinPlugin : JavaPlugin`
+  - [`KotlinPlugin : JavaPlugin`](../KotlinPlugin)
     > a abstract class allow to use kotlin feature to make plugin development easier
   - `PlayerCommandBase : CommandBase`
     > an interface extending `CommandBase` ensure executor is a player
