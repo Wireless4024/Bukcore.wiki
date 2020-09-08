@@ -62,6 +62,12 @@ CommandName(plugin).register()
 if command is registered into kotlin plugin here are what you can do
 ```kotlin
 plugin:KotlinPlugin = ...
+// plugin.enableCommand(name:String)
+// plugin.disableCommand(name:String)
+
+// plugin.registerCommand(name:String, command:Command)
+// plugin.unregisterCommand(name:String, purge:Boolean)
+
 
 plugin.disableCommand("command-name")
 // if you use /command-name in game it's will unknown command
@@ -74,6 +80,9 @@ plugin.unregisterCommand("command-name")
 
 plugin.enableCommand("command-name")
 // if you use /command-name in game it's will be back lol?
+
+plugin.enableAllCommand()
+// to enable all disabled command
 ```
 
 ### get file in config folder
